@@ -178,7 +178,7 @@ The class Connector was designed to provides client side asynchronous connection
 ```java
 public class ConnectionFactory {
 
-    public static ClientImpl create(host, port) {
+    public static ClientImpl create(String host, int port) {
         ClientImpl client = Connector.create(clientFactory, packetHandler, packetExecutor).connect(new InetSocketAddress(host, port));
         return client;
     }
