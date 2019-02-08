@@ -1,4 +1,4 @@
-# Asynchonous Massively Multiplayer Online Core
+# Asynchronous Massively Multiplayer Online Core
 
 #### The  Goal
 
